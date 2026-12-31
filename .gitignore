@@ -1,0 +1,17 @@
+# Secrets / signing material
+Token.txt
+Token.txt 
+*.keystore
+*.jks
+*.pk8
+*.pem
+*.idsig
+
+# APK and build outputs
+*.apk
+out/
+build/
+
+# Python
+__pycache__/
+*.pyc
